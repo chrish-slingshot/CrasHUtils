@@ -968,7 +968,15 @@ class ListLoraLoaderUI {
             );
         }
 
+        const loraValues = loraWidgets.map((widget) => [widget.name, widget.value]);
         node.widgets = domWidget ? [domWidget, ...loraWidgets, ...others] : [...loraWidgets, ...others];
+
+        // Newer ComfyUI frontends store widget values by node + widget name, and a new widget that
+        // reuses a name inherits the previously stored value. Write the values back explicitly.
+        for (const [name, value] of loraValues) {
+            const widget = node.widgets.find((w) => w.name === name);
+            if (widget) widget.value = value;
+        }
     }
 
     async refreshSelectedTriggers() {
