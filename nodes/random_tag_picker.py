@@ -80,7 +80,7 @@ class RandomTagPicker:
             raise FileNotFoundError(f"Tag file not found: {file_path}")
 
         tags = []
-        with open(file_path, "r", encoding="utf-8") as handle:
+        with open(file_path, "r", encoding="utf-8-sig") as handle:
             for line in handle:
                 line = line.strip()
                 if not line.startswith(TAG_PREFIX):
