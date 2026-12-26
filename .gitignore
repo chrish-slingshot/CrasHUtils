@@ -130,3 +130,6 @@ dmypy.json
 
 # Visual Studio
 *.vs
+# DOOM shareware files (downloaded automatically by the DOOM node)
+doom/*.EXE
+doom/*.WAD
