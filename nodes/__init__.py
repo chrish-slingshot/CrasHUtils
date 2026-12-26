@@ -11,6 +11,7 @@ from .space_invaders_game import SpaceInvadersGame
 from .doom_game import DoomGame
 from .grid_lora_loader import GridLoraLoader
 from .list_lora_loader import ListLoraLoader
+from .random_tag_picker import RandomTagPicker
 
 NODE_CLASS_MAPPINGS = {
     ImageGlitcher.NAME: ImageGlitcher,
@@ -28,6 +29,7 @@ NODE_CLASS_MAPPINGS = {
     DoomGame.NAME: DoomGame,
     GridLoraLoader.NAME: GridLoraLoader,
     ListLoraLoader.NAME: ListLoraLoader,
+    RandomTagPicker.NAME: RandomTagPicker,
 }
 
 NODE_DISPLAY_NAME_MAPPINGS = {
@@ -46,6 +48,7 @@ NODE_DISPLAY_NAME_MAPPINGS = {
     "DoomGame": "DOOM 👹",
     "GridLoraLoader": "Grid LoRA Loader",
     "ListLoraLoader": "List LoRA Loader",
+    "RandomTagPicker": "Random Tag Picker",
 }
 
 __all__ = ["NODE_CLASS_MAPPINGS", "NODE_DISPLAY_NAME_MAPPINGS"]
